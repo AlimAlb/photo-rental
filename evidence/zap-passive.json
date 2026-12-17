@@ -1,0 +1,35 @@
+{
+  "mode": "passive",
+  "zap_version": "2.17.1",
+  "records_remaining": 0,
+  "alerts": [
+    {
+      "rule": "10111",
+      "name": "Authentication Request Identified",
+      "risk": "Informational",
+      "confidence": "Low",
+      "path": "/sessions"
+    },
+    {
+      "rule": "10111",
+      "name": "Authentication Request Identified",
+      "risk": "Informational",
+      "confidence": "Low",
+      "path": "/sessions"
+    },
+    {
+      "rule": "10111",
+      "name": "Authentication Request Identified",
+      "risk": "Informational",
+      "confidence": "Low",
+      "path": "/sessions"
+    },
+    {
+      "rule": "10112",
+      "name": "Session Management Response Identified",
+      "risk": "Informational",
+      "confidence": "High",
+      "path": "/sessions"
+    }
+  ]
+}

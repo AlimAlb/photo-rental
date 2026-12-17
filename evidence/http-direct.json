@@ -1,0 +1,104 @@
+{
+  "transport": "direct",
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/catalog",
+      "role": "anonymous",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/requests",
+      "role": "anonymous",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/sessions",
+      "role": "anonymous",
+      "status": 200,
+      "fixture_role": "customer"
+    },
+    {
+      "method": "POST",
+      "path": "/sessions",
+      "role": "anonymous",
+      "status": 200,
+      "fixture_role": "other_customer"
+    },
+    {
+      "method": "POST",
+      "path": "/sessions",
+      "role": "anonymous",
+      "status": 200,
+      "fixture_role": "staff"
+    },
+    {
+      "method": "POST",
+      "path": "/requests",
+      "role": "customer",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "path": "/requests/{id}",
+      "role": "customer",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/requests/{id}",
+      "role": "other_customer",
+      "status": 404
+    },
+    {
+      "method": "GET",
+      "path": "/inventory",
+      "role": "staff",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/requests/{id}/decision",
+      "role": "customer",
+      "status": 403
+    },
+    {
+      "method": "POST",
+      "path": "/requests/{id}/decision",
+      "role": "staff",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/requests/{id}/issue",
+      "role": "staff",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/requests/{id}/return",
+      "role": "staff",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/requests/{id}/return",
+      "role": "staff",
+      "status": 409
+    },
+    {
+      "method": "DELETE",
+      "path": "/sessions/current",
+      "role": "customer",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "path": "/requests",
+      "role": "customer",
+      "status": 401
+    }
+  ]
+}

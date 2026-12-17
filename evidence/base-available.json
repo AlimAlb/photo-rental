@@ -1,0 +1,25 @@
+{
+  "collected_at": "2026-12-17T16:00:18.063456+00:00",
+  "indexes": [
+    {
+      "url": "https://dl-3.alpinelinux.org/alpine/v3.25/main/aarch64/APKINDEX.tar.gz",
+      "sha256": "e8b4840495590c9a7c174cbf0b7dbbea17c2ad21de629b8e7955f9acf64b12fc",
+      "versions": {
+        "busybox": "1.38.0-r9",
+        "busybox-binsh": "1.38.0-r9",
+        "sqlite-libs": "3.54.1-r0",
+        "ssl_client": "1.38.0-r9"
+      }
+    },
+    {
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/aarch64/APKINDEX.tar.gz",
+      "sha256": "e8b4840495590c9a7c174cbf0b7dbbea17c2ad21de629b8e7955f9acf64b12fc",
+      "versions": {
+        "busybox": "1.38.0-r9",
+        "busybox-binsh": "1.38.0-r9",
+        "sqlite-libs": "3.54.1-r0",
+        "ssl_client": "1.38.0-r9"
+      }
+    }
+  ]
+}

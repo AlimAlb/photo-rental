@@ -8,7 +8,7 @@
 
 [Техническое задание](SPEC.md) · [Требования безопасности](SPEC.md#3-защитные-требования) · [Модель угроз](THREAT_MODEL.md) · [Проектные решения](SECURITY_DESIGN.md) · [Индивидуальный вклад](CONTRIBUTIONS.md) · [Использование генеративного ИИ](AI_USAGE.md)
 
-[Запуск и проверка EK3](VERIFY.md) · [Индекс свидетельств](EVIDENCE_INDEX.md) · [Критерий допуска](RELEASE_DECISION.md)
+[Запуск и проверка EK3](VERIFY.md) · [Индекс свидетельств](EVIDENCE_INDEX.md) · [Реестр находок](FINDINGS.md) · [Решение о выпуске](RELEASE_DECISION.md)
 
 ## 1. Назначение
 
