@@ -1,0 +1,3 @@
+# Public Python release signing-key fingerprint recorded in the base image metadata.
+776c4e99b4426152aeb9c2373012618632812477:evidence/image-scan.json:generic-api-key:68
+776c4e99b4426152aeb9c2373012618632812477:evidence/image-scan.json:generic-api-key:186

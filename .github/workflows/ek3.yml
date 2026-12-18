@@ -36,6 +36,7 @@ jobs:
             -e GIT_CONFIG_COUNT=1 -e GIT_CONFIG_KEY_0=safe.directory -e GIT_CONFIG_VALUE_0=/repo \
             -v "$PWD:/repo:ro" -v "$PWD/.ek3-tools/reports:/reports" \
             ghcr.io/gitleaks/gitleaks:v8.30.1 git /repo --log-opts=--all \
+            --gitleaks-ignore-path /repo/.gitleaksignore \
             --redact=100 --report-format json --report-path /reports/gitleaks.json
       - name: Python dependency audit
         if: always()
@@ -66,3 +67,5 @@ jobs:
         with:
           name: ek3-${{ github.sha }}
           path: .ek3-tools/reports/
+          include-hidden-files: true
+          if-no-files-found: error
